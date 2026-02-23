@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉclatAroma - Cart</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+    <div class="logo">ÉclatAroma</div>
+
+    <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+    <div class="nav-right">
+        <a href="cart.html" class="cart-icon active">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
+        </a>
+        <div class="hamburger" onclick="toggleMobileNav()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html">Cart</a>
+</div>
+</header>
+
+<section class="cart-hero">
+    <h1>Your Shopping Cart</h1>
+</section>
+
+<section class="cart-container">
+    <div class="cart-items" id="cartItems">
+        <!-- Items akan di-generate JS -->
+    </div>
+
+    <div class="cart-summary">
+        <h3>Order Summary</h3>
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="subtotal">Rp0</span>
+        </div>
+        <div class="summary-row">
+            <span>Tax (10%)</span>
+            <span id="tax">Rp0</span>
+        </div>
+        <div class="summary-total">
+            <span>Total</span>
+            <span id="total">Rp0</span>
+        </div>
+        <button id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+</section>
+
+<!-- CHECKOUT MODAL -->
+<div class="checkout-modal" id="checkoutModal">
+    <div class="checkout-box">
+        <h3>Checkout</h3>
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Address" required>
+        <input type="text" placeholder="Phone Number" required>
+        <button id="confirmCheckout">Confirm Order</button>
+        <button id="closeModal">Cancel</button>
+    </div>
+</div>
+
+<footer>
+<div class="footer-container">
+
+    <div class="footer-brand">
+        <h3>ÉclatAroma</h3>
+        <p>Menghadirkan lilin premium berkualitas tinggi untuk menciptakan kehangatan, kenyamanan, dan sentuhan kemewahan di setiap ruang Anda. Terima kasih telah mempercayakan kebutuhan aroma terbaik Anda kepada kami.</p>
+    </div>
+
+    <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="home.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="cart.html">Cart</a>
+    </div>
+
+    <div class="footer-social">
+        <h4>Follow Us</h4>
+
+        <a href="https://www.instagram.com/eclat_aromaa/" target="_blank">
+            <i class="fa-brands fa-instagram"></i> Instagram
+        </>
+
+        <a href="#" target="_blank">
+            <i class="fa-brands fa-facebook"></i> Facebook
+        </a>
+
+        <a href="#" target="_blank">
+            <i class="fa-brands fa-tiktok"></i> TikTok
+        </a>
+    </div>
+
+</div>
+</footer>
+
+<script src="global.js"></script>
+</body>
+</html>

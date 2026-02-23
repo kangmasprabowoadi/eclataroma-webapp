@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉclatAroma - Menu</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+    <div class="logo">ÉclatAroma</div>
+
+    <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+    <div class="nav-right">
+        <a href="cart.html" class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
+        </a>
+        <div class="hamburger" onclick="toggleMobileNav()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html">Cart</a>
+</div>
+</header>
+
+<section class="products-hero">
+  <h1>Koleksi Lilin Kami</h1>
+  <p>Temukan aroma yang sempurna untuk setiap suasana hati Anda</p>
+</section>
+
+<section class="product-controls">
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">Semua</button>
+    <button class="filter-btn" data-filter="relaxation">Relaksasi</button>
+    <button class="filter-btn" data-filter="fresh">Segar</button>
+    <button class="filter-btn" data-filter="gourmand">Lezat</button>
+    <button class="filter-btn" data-filter="luxury">Mewah</button>
+  </div>
+
+  <input type="text" id="searchInput" placeholder="Cari Lilin...">
+
+  <select id="sortSelect">
+    <option value="default">Urutkan Berdasarkan</option>
+    <option value="low-high">Harga: Terendah ke Tertinggi</option>
+    <option value="high-low">Harga: Tertinggi ke Terendah</option>
+  </select>
+</section>
+
+<section class="products-grid" id="productsGrid">
+
+  <!-- RELAXATION -->
+  <div class="product-card" data-category="relaxation" data-name="Lavender Calm" data-price="129000">
+    <img src="/img/lavender calm candle.jpg.jpeg" alt="">
+    <h3>Lavender Calm</h3>
+    <p>Lavender yang menenangkan untuk relaksasi mendalam</p>
+    <span class="price">Rp129.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="relaxation" data-name="Chamomile Dream" data-price="139000">
+    <img src="/img/chamomile dream candle.jpg.jpeg" alt="">
+    <h3>Chamomile Dream</h3>
+    <p>Aroma lembut untuk malam yang tenang</p>
+    <span class="price">Rp139.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="relaxation" data-name="Eucalyptus Zen" data-price="149000">
+    <img src="/img/Eucalyptus Zen.jpg" alt="">
+    <h3>Eucalyptus Zen</h3>
+    <p>Segarkan pikiran dan tubuh Anda</p>
+    <span class="price">Rp149.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="relaxation" data-name="Midnight Therapy" data-price="159000">
+    <img src="/img/Midnight Therapy.jpg" alt="">
+    <h3>Midnight Therapy</h3>
+    <p>Pendamping sempurna untuk tidur</p>
+    <span class="price">Rp159.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <!-- FRESH -->
+  <div class="product-card" data-category="fresh" data-name="Ocean Breeze" data-price="139000">
+    <img src="/img/Ocean Breeze.jpeg" alt="">
+    <h3>Ocean Breeze</h3>
+    <p>Aroma pantai yang bersih dan segar</p>
+    <span class="price">Rp139.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="fresh" data-name="Citrus Burst" data-price="149000">
+    <img src="/img/citrus burst candle.jpg.jpeg" alt="">
+    <h3>Citrus Burst</h3>
+    <p>Aroma yang cerah dan menyegarkan</p>
+    <span class="price">Rp149.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="fresh" data-name="Mint Revival" data-price="129000">
+    <img src="/img/mint revival candle.jpg.jpeg" alt="">
+    <h3>Mint Revival</h3>
+    <p>Aroma sejuk dan menyegarkan</p>
+    <span class="price">Rp129.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="fresh" data-name="Fresh Linen" data-price="139000">
+    <img src="/img/fresh linen candles.jpg.jpeg" alt="">
+    <h3>Fresh Linen</h3>
+    <p>Aroma rumah yang lembut dan bersih</p>
+    <span class="price">Rp139.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <!-- GOURMAND -->
+  <div class="product-card" data-category="gourmand" data-name="Vanilla Serenity" data-price="149000">
+    <img src="/img/vanilla serenity candle.jpg.jpeg" alt="">
+    <h3>Vanilla Serenity</h3>
+    <p>Aroma vanila yang hangat dan menenangkan</p>
+    <span class="price">Rp149.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="gourmand" data-name="Caramel Bliss" data-price="159000">
+    <img src="/img/caramel bliss candle.jpg.jpeg" alt="">
+    <h3>Caramel Bliss</h3>
+    <p>Kelezatan yang manis dan lembut</p>
+    <span class="price">Rp159.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="gourmand" data-name="Mocha Glow" data-price="169000">
+    <img src="/img/mocha glow candle.jpg.jpeg" alt="">
+    <h3>Mocha Glow</h3>
+    <p>Aroma nyaman yang terinspirasi dari kopi</p>
+    <span class="price">Rp169.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="gourmand" data-name="Chocolate Indulgence" data-price="179000">
+    <img src="/img/chocolate indulgence candle.jpg.jpeg" alt="">
+    <h3>Chocolate Indulgence</h3>
+    <p>Aroma mewah kakao yang kaya</p>
+    <span class="price">Rp179.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <!-- LUXURY -->
+  <div class="product-card" data-category="luxury" data-name="Amber Royale" data-price="189000">
+    <img src="/img/amber royale candle.jpg.jpeg" alt="">
+    <h3>Amber Royale</h3>
+    <p>Warna kuning keemasan yang hangat dan elegan</p>
+    <span class="price">Rp189.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="luxury" data-name="Oud Essence" data-price="199000">
+    <img src="/img/oud essence candle.png" alt="">
+    <h3>Oud Essence</h3>
+    <p>Aroma mewah oriental yang dalam</p>
+    <span class="price">Rp199.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="luxury" data-name="Sandalwood Prestige" data-price="179000">
+    <img src="/img/sandalwood prestige candles.jpg.jpeg" alt="">
+    <h3>Sandalwood Prestige</h3>
+    <p>Aroma kayu yang mewah</p>
+    <span class="price">Rp179.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+  <div class="product-card" data-category="luxury" data-name="Rose Gold Aura" data-price="189000">
+    <img src="/img/Rose Gold Aura.jpeg" alt="">
+    <h3>Rose Gold Aura</h3>
+    <p>Keanggunan bunga premium</p>
+    <span class="price">Rp189.000</span>
+    <button class="add-to-cart">Tambah ke Keranjang</button>
+  </div>
+
+</section>
+
+<footer>
+<div class="footer-container">
+
+    <div class="footer-brand">
+        <h3>ÉclatAroma</h3>
+        <p>Menghadirkan lilin premium berkualitas tinggi untuk menciptakan kehangatan, kenyamanan, dan sentuhan kemewahan di setiap ruang Anda. Terima kasih telah mempercayakan kebutuhan aroma terbaik Anda kepada kami.</p>
+    </div>
+
+    <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="home.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="cart.html">Cart</a>
+    </div>
+
+    <div class="footer-social">
+        <h4>Follow Us</h4>
+
+        <a href="https://www.instagram.com/eclat_aromaa/" target="_blank">
+            <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+
+        <a href="#" target="_blank">
+            <i class="fa-brands fa-facebook"></i> Facebook
+        </a>
+
+        <a href="#" target="_blank">
+            <i class="fa-brands fa-tiktok"></i> TikTok
+        </a>
+    </div>
+
+</div>
+</footer>
+
+<script src="global.js"></script>
+</body>
+</html>

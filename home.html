@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉclatAroma - Home</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+    <div class="logo">ÉclatAroma</div>
+
+    <ul class="nav-links">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+    <div class="nav-right">
+        <a href="cart.html" class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
+        </a>
+        <div class="hamburger" onclick="toggleMobileNav()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html">Cart</a>
+</div>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Lilin Beraroma Mewah</h1>
+            <p>Temukan aroma premium untuk menghadirkan kehangatan dan kemewahan di setiap ruang Anda.</p>
+            <a href="menu.html" class="btn-primary">Beli Sekarang!</a>
+        </div>
+    </section>
+
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="featured">
+        <h2>Koleksi Unggulan</h2>
+
+        <div class="featured-grid">
+
+            <div class="featured-card">
+                <img src="/img/Vanilla Serenity.jpg" alt="Vanilla Candle">
+                <h3>Vanilla Serenity</h3>
+                <p>Rp 129.000</p>
+                <a href="menu.html" class="btn-secondary">Lihat</a>
+            </div>
+
+            <div class="featured-card">
+                <img src="/img/lavender calm candle.jpg.jpeg" alt="Lavender Candle">
+                <h3>Lavender Calm</h3>
+                <p>Rp 139.000</p>
+                <a href="menu.html" class="btn-secondary">Lihat</a>
+            </div>
+
+            <div class="featured-card">
+                <img src="/img/Ocean Breeze.jpeg" alt="Ocean Candle">
+                <h3>Ocean Breeze</h3>
+                <p>Rp 149.000</p>
+                <a href="menu.html" class="btn-secondary">Lihat</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-us">
+        <h2>Kenapa Pilih ÉclatAroma?</h2>
+
+        <div class="why-grid">
+
+            <div class="why-item">
+                <i class="fa-solid fa-star"></i>
+                <h3>Premium Quality</h3>
+                <p>Dibuat dari bahan berkualitas tinggi dengan aroma tahan lama.</p>
+            </div>
+
+            <div class="why-item">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Eco Friendly</h3>
+                <p>Menggunakan bahan ramah lingkungan dan aman untuk keluarga.</p>
+            </div>
+
+            <div class="why-item">
+                <i class="fa-solid fa-truck"></i>
+                <h3>Fast Delivery</h3>
+                <p>Pengiriman cepat dan aman ke seluruh Indonesia.</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+<div class="footer-container">
+
+    <div class="footer-brand">
+        <h3>ÉclatAroma</h3>
+        <p>Menghadirkan lilin premium berkualitas tinggi untuk menciptakan kehangatan, kenyamanan, dan sentuhan kemewahan di setiap ruang Anda. Terima kasih telah mempercayakan kebutuhan aroma terbaik Anda kepada kami.</p>
+    </div>
+
+    <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="home.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="cart.html">Cart</a>
+    </div>
+
+    <div class="footer-social">
+        <h4>Follow Us</h4>
+
+        <a href="https://www.instagram.com/eclat_aromaa/" target="_blank">
+            <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+
+        <a href="#" target="_blank">
+            <i class="fa-brands fa-facebook"></i> Facebook
+        </a>
+
+        <a href="#" target="_blank">
+            <i class="fa-brands fa-tiktok"></i> TikTok
+        </a>
+    </div>
+
+</div>
+</footer>
+
+<script src="global.js"></script>
+</body>
+</html>
